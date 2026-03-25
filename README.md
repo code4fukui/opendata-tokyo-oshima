@@ -1,15 +1,25 @@
 # opendata-tokyo-oshima
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-This project fetches and publishes transportation schedule data for the Oshima island, Tokyo.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Features
-- Automatically fetches the latest schedule data from the Tokai Kisen ferry schedule website
-- Saves the data as CSV files in the `data` directory, one file per day
-- Schedules a GitHub Actions workflow to run the data fetch task hourly
+**Live demo**: https://code4fukui.github.io/opendata-tokyo-oshima/
 
-## Data / API
-The data is fetched from the [Tokai Kisen ferry schedule website](https://www.tokaikisen.co.jp/schedule/).
+## Technology Stack
+
+
+## Project Structure
+
+- `data/` — Data files and fixtures
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/opendata-tokyo-oshima/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
